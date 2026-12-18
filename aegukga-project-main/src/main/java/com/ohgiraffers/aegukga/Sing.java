@@ -15,5 +15,13 @@ System.out.println("우리나라 만세");
         // 후렴구 출력부
         System.out.println("무궁화 삼천리 화려강산" +
                "대한사람 대한으로 길이 보전하세");
+
+       //2절 출력부
+       System.out.println("남산위에 저 소나무");
+       System.out.println("철갑을 두른듯")
+//후렴구 출력부
+       System.out.println("무궁화 삼천리 화려강삼"+
+       "대한사람 대한으로 길이 보전하세")
+
     }
 }
